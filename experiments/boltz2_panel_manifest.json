@@ -1,0 +1,148 @@
+{
+  "boltz_version": "2.2.1",
+  "seed": 42,
+  "cli_flags": "--model boltz2 --use_msa_server --no_kernels --num_workers 0 --max_parallel_samples 1 --seed 42 --output_format pdb",
+  "targets": {
+    "FKBP12_FRB": {
+      "uniprot": [
+        "P62942 (1-108)",
+        "P42345 (2015-2114)"
+      ],
+      "note": "FKBP12 + MTOR FRB ternary complex"
+    },
+    "EGFR_KD": {
+      "uniprot": [
+        "P00533 (696-1022)"
+      ],
+      "note": "EGFR tyrosine kinase domain"
+    },
+    "XPO1_NES": {
+      "uniprot": [
+        "O14980 (460-620)"
+      ],
+      "note": "XPO1 NES cleft containing Cys528"
+    }
+  },
+  "complexes": [
+    {
+      "name": "FKBP12_FRB__Rapamycin",
+      "target": "FKBP12_FRB",
+      "drug": "Rapamycin",
+      "label": 1,
+      "n_aa": 208,
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)O)C)C)O)OC)C)C)C)OC"
+    },
+    {
+      "name": "FKBP12_FRB__Temsirolimus",
+      "target": "FKBP12_FRB",
+      "drug": "Temsirolimus",
+      "label": 1,
+      "n_aa": 208,
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OC(=O)C(C)(CO)CO)C)C)O)OC)C)C)C)OC"
+    },
+    {
+      "name": "FKBP12_FRB__Everolimus",
+      "target": "FKBP12_FRB",
+      "drug": "Everolimus",
+      "label": 1,
+      "n_aa": 208,
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OCCO)C)C)O)OC)C)C)C)OC"
+    },
+    {
+      "name": "FKBP12_FRB__Selinexor",
+      "target": "FKBP12_FRB",
+      "drug": "Selinexor",
+      "label": 0,
+      "n_aa": 208,
+      "smiles": "C1=CN=C(C=N1)NNC(=O)C=CN2C=NC(=N2)C3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F"
+    },
+    {
+      "name": "FKBP12_FRB__Erlotinib",
+      "target": "FKBP12_FRB",
+      "drug": "Erlotinib",
+      "label": 0,
+      "n_aa": 208,
+      "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC"
+    },
+    {
+      "name": "FKBP12_FRB__Panobinostat",
+      "target": "FKBP12_FRB",
+      "drug": "Panobinostat",
+      "label": 0,
+      "n_aa": 208,
+      "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO"
+    },
+    {
+      "name": "EGFR_KD__Erlotinib",
+      "target": "EGFR_KD",
+      "drug": "Erlotinib",
+      "label": 1,
+      "n_aa": 327,
+      "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC"
+    },
+    {
+      "name": "EGFR_KD__Afatinib",
+      "target": "EGFR_KD",
+      "drug": "Afatinib",
+      "label": 1,
+      "n_aa": 327,
+      "smiles": "CN(C)CC=CC(=O)NC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=C(C=C3)F)Cl)OC4CCOC4"
+    },
+    {
+      "name": "EGFR_KD__Rapamycin",
+      "target": "EGFR_KD",
+      "drug": "Rapamycin",
+      "label": 0,
+      "n_aa": 327,
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)O)C)C)O)OC)C)C)C)OC"
+    },
+    {
+      "name": "EGFR_KD__Selinexor",
+      "target": "EGFR_KD",
+      "drug": "Selinexor",
+      "label": 0,
+      "n_aa": 327,
+      "smiles": "C1=CN=C(C=N1)NNC(=O)C=CN2C=NC(=N2)C3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F"
+    },
+    {
+      "name": "EGFR_KD__Panobinostat",
+      "target": "EGFR_KD",
+      "drug": "Panobinostat",
+      "label": 0,
+      "n_aa": 327,
+      "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO"
+    },
+    {
+      "name": "XPO1_NES__Selinexor",
+      "target": "XPO1_NES",
+      "drug": "Selinexor",
+      "label": 1,
+      "n_aa": 161,
+      "smiles": "C1=CN=C(C=N1)NNC(=O)C=CN2C=NC(=N2)C3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F"
+    },
+    {
+      "name": "XPO1_NES__Rapamycin",
+      "target": "XPO1_NES",
+      "drug": "Rapamycin",
+      "label": 0,
+      "n_aa": 161,
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)O)C)C)O)OC)C)C)C)OC"
+    },
+    {
+      "name": "XPO1_NES__Erlotinib",
+      "target": "XPO1_NES",
+      "drug": "Erlotinib",
+      "label": 0,
+      "n_aa": 161,
+      "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC"
+    },
+    {
+      "name": "XPO1_NES__Panobinostat",
+      "target": "XPO1_NES",
+      "drug": "Panobinostat",
+      "label": 0,
+      "n_aa": 161,
+      "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use CrystalFlow-VC or CrystalFlowWhiteBox in your research, please cite it as below."
+title: "CrystalFlow-VC: Calibrated White-Box Virtual Cell Verification, Foundation-Model Calibration, and 3D Affinity Gating"
+version: 1.2.0
+date-released: 2026-12-23
+license: MIT
+type: software
+authors:
+  - family-names: "Lin"
+    given-names: "Jundong"
+    email: "2680XH20015@m.fudan.edu.cn"
+repository-code: "https://github.com/jiuyueqingkong1999/CrystalFlow-VC"
+keywords:
+  - single-cell perturbation prediction
+  - virtual cell benchmark
+  - VCBench
+  - empirical Bayes
+  - zero-inflated hurdle transport
+  - Boltz-2

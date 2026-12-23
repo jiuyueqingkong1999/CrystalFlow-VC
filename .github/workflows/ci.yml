@@ -1,0 +1,35 @@
+name: CrystalFlow-VC CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  unit-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install CPU PyTorch and package dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install lightning
+          pip install -e .
+
+      - name: Run CrystalFlowWhiteBox plugin adversarial & contract tests
+        run: python tests/test_vcbench_plugin.py
+
+      - name: Run core white-box & split-conformal smoke test
+        run: python experiments/smoke_test_repo.py
+
+      - name: Run self-contained Double-Ledger Quarantine demo
+        run: python experiments/run_quarantine_demo.py --out-dir ./ci_outputs

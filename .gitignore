@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Large scientific datasets & weights (never commit to Git)
+*.h5ad
+*.h5
+*.hdf5
+*.parquet
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+*.pkl
+*.tar
+*.tar.gz
+*.zip
+*.a3m
+*.pdb
+*.cif
+data/
+external/
+boltz_cache/
+boltz_out*/
+lightning_logs/
+wandb/
+outputs/
+multirun/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
