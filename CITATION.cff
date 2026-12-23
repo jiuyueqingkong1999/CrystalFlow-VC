@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use CrystalFlow-VC or CrystalFlowWhiteBox in your research, please cite it as below."
 title: "CrystalFlow-VC: Calibrated White-Box Virtual Cell Verification, Foundation-Model Calibration, and 3D Affinity Gating"
 version: 1.2.0
+doi: "10.5281/zenodo.25552858"
 date-released: 2026-12-23
 license: MIT
 type: software

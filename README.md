@@ -1,5 +1,9 @@
 # CrystalFlow-VC (`v1.2.0`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552858.svg)](https://doi.org/10.5281/zenodo.25552858)
+[![CI](https://github.com/jiuyueqingkong1999/CrystalFlow-VC/actions/workflows/ci.yml/badge.svg)](https://github.com/jiuyueqingkong1999/CrystalFlow-VC/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Calibrated White-Box Virtual Cell Verification, 4-Track `VCBench` Plugin, Foundation-Model Post-Hoc Calibration, and Back-End 3D Physical Affinity Gating**
 
 > *A lightweight, zero-pretraining, zero-validation-leakage white-box perturbation modeling & verification framework providing (1) `CrystalFlowWhiteBox v1.2` — a drop-in `maoxinjie/VCBench` plugin verified across **all 4 official tracks** (`Genetic`, `Chemical`, `Patient`, `Context`) and **all 5 official data packages** using unmodified vendored `VCBench._vendor.cell_eval` (`0.6.6`, `pdex==0.1.28`), (2) non-destructive post-hoc calibration for virtual cell foundation models (`STATE`), (3) control-gated cytokine transport (`PBMC`) and a decoupled `DE-Head`, (4) Double-Ledger Quarantine against recursive self-feeding collapse, and (5) a back-end `Boltz-2` 3D physical affinity gate.*
